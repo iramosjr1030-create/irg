@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Academic & Career Portfolio — Ismael Ramos</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071133;
+      --card:#0b1a3a;
+      --accent:#ff8a00;
+      --muted:#9fb0d6;
+      --text:#ffffff;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:var(--text); background:linear-gradient(180deg,var(--bg),#0a1530); -webkit-font-smoothing:antialiased}
+    header{background:rgba(255,255,255,0.04);backdrop-filter: blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+    .nav{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:24px;padding:18px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:10px;overflow:hidden;border:2px solid rgba(255,255,255,0.06)}
+    .logo img{width:100%;height:100%;object-fit:cover}
+    h1.brand-title{font-family:Merriweather, serif;font-size:18px;margin:0}
+    nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover, nav a.active{background:linear-gradient(90deg, rgba(255,138,0,0.12), rgba(255,138,0,0.06));color:var(--accent)}
+    main{max-width:var(--max);margin:32px auto;padding:0 20px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:22px;border:1px solid rgba(255,255,255,0.03)}
+    h2{font-family:Merriweather, serif;color:var(--accent);margin:0 0 8px 0}
+    p.lead{color:var(--muted);margin:0 0 12px 0}
+    .profile-pic{width:100%;height:320px;border-radius:10px;object-fit:cover;border:1px solid rgba(255,255,255,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .two-col{display:flex;gap:18px}
+    .col{flex:1}
+    .section{margin-top:20px}
+    .small{font-size:14px;color:var(--muted)}
+    footer{max-width:var(--max);margin:36px auto;padding:18px;color:var(--muted);font-size:13px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:1fr}.profile-pic{height:260px}}
+    .page{display:none}
+    .page.active{display:block}
+    .image-sm{width:100%;height:160px;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,0.04)}
+    .list{padding-left:18px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#071133;font-weight:700;text-decoration:none}
+    .works-cited a{color:var(--muted);text-decoration:underline}
+    .card-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width:700px){.card-columns{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo"><img src="assets/profile.jpg" alt="Profile"></div>
+        <div>
+          <div class="brand-title">Ismael Ramos — Academic Portfolio</div>
+          <div class="small">Major: Cybersecurity — A.A. candidate at Hillsborough Community College</div>
+        </div>
+      </div>
+      <nav style="margin-left:auto;display:flex;gap:6px">
+        <a href="#home" data-link class="active">Home</a>
+        <a href="#hcc" data-link>Academics — HCC</a>
+        <a href="#beyond" data-link>Academics — Beyond HCC</a>
+        <a href="#career" data-link>Future Career</a>
+        <a href="#emerging" data-link>Emerging Tech</a>
+        <a href="#works" data-link>Works Cited</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="card">
+          <h2>Welcome</h2>
+          <p class="lead">Hello — this is my academic and career planning website. Use the navigation to move between pages and fill in any fields that are currently placeholders. The design uses high-contrast colors and clear typography to ensure accessibility and readability.</p>
+
+          <div class="section">
+            <h3 style="margin:0">Quick facts</h3>
+            <ul class="list small">
+              <li>Chosen major: <strong>Cybersecurity</strong></li>
+              <li>HCC award goal: <strong>Associate of Arts in Cybersecurity (A.A.)</strong></li>
+              <li>Future focus: Cyber defense, digital forensics, and secure software development.</li>
+            </ul>
+          </div>
+
+          <div class="section card-columns">
+            <div class="card small">
+              <h4 style="margin-top:0">How to use this site</h4>
+              <ol>
+                <li>Click a page in the nav.</li>
+                <li>Replace the placeholder images in /assets with your own.</li>
+                <li>Edit text directly in the HTML file or use an editor.</li>
+              </ol>
+            </div>
+            <div class="card small">
+              <h4 style="margin-top:0">Accessibility notes</h4>
+              <p class="small">High contrast colors and readable font sizes were selected. Headings use Merriweather and body uses Inter for legibility.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <aside>
+          <div class="card">
+            <img class="profile-pic" src="assets/profile.jpg" alt="Your photo">
+            <h3 style="margin-top:12px">Ismael Ramos Gonzalez</h3>
+            <p class="small">Student at Hillsborough Community College — Tampa, FL. Use this area for a short bio (2–3 sentences) about yourself.</p>
+            <a class="btn" href="#hcc" data-link>Start: HCC Academics</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HCC Academics -->
+    <section id="hcc" class="page">
+      <div class="card">
+        <h2>Academics — HCC</h2>
+        <p class="lead">Chosen major: <strong>Cybersecurity (A.A.)</strong></p>
+
+        <div class="grid section">
+          <div class="card">
+            <h3>Degree / Certificate</h3>
+            <p class="small">Associate of Arts in Cybersecurity — this program prepares students for transfer to a four-year university or for entry-level positions in IT security.</p>
+
+            <h4>Representative HCC classes</h4>
+
+            <table class="small" style="width:100%;border-collapse:collapse;color:var(--muted)">
+              <tr><th style="text-align:left;padding:6px 4px">Semester</th><th style="text-align:left;padding:6px 4px">Course</th></tr>
+              <tr><td style="padding:6px 4px">Sem 1</td><td>CGS 1000 — Introduction to Computers & Technology</td></tr>
+              <tr><td style="padding:6px 4px">Sem 1</td><td>ENC 1101 — English Composition I</td></tr>
+              <tr><td style="padding:6px 4px">Sem 1</td><td>MAC 1147 — Precalculus Algebra & Trigonometry</td></tr>
+
+              <tr><td style="padding:6px 4px">Sem 2</td><td>CGS 1540 — Database Management I</td></tr>
+              <tr><td style="padding:6px 4px">Sem 2</td><td>COP 1000 — Programming Logic</td></tr>
+              <tr><td style="padding:6px 4px">Sem 2</td><td>ENC 1102 — English Composition II</td></tr>
+
+              <tr><td style="padding:6px 4px">Sem 3</td><td>MAD 2104 — Discrete Math</td></tr>
+              <tr><td style="padding:6px 4px">Sem 3</td><td>PHY 1020C — Conceptual Physics</td></tr>
+              <tr><td style="padding:6px 4px">Sem 3</td><td>SPC 1608 — Public Speaking</td></tr>
+
+              <tr><td style="padding:6px 4px">Sem 4</td><td>STA 2023 — Statistics</td></tr>
+              <tr><td style="padding:6px 4px">Sem 4</td><td>General Education: Biological Science + Lab</td></tr>
+              <tr><td style="padding:6px 4px">Sem 4</td><td>General Education: Humanities</td></tr>
+
+              <tr><td style="padding:6px 4px">Sem 5</td><td>Programming Elective (COP 1030 / COP 1220 / etc.)</td></tr>
+              <tr><td style="padding:6px 4px">Sem 5</td><td>OOP Elective (COP 2224 / COP 2360 / etc.)</td></tr>
+              <tr><td style="padding:6px 4px">Sem 5</td><td>AMH 2010 or AMH 2020 or POS 2041 — History/Gov</td></tr>
+
+              <tr><td style="padding:6px 4px">Sem 6</td><td>ECO 2013 — Macroeconomics</td></tr>
+              <tr><td style="padding:6px 4px">Sem 6</td><td>IDS 2891 — Connections (1 cr.)</td></tr>
+            </table>
+
+            <p class="small">(Replace these with your official HCC course codes from your advisor or degree plan.)</p>
+          </div>
+
+          <div class="card">
+            <h3>Supporting image</h3>
+            <img class="image-sm" src="assets/hcc-campus.jpg" alt="HCC campus or classroom">
+            <p class="small">Replace with your own image.</p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Why this major?</h3>
+          <p class="small">Cybersecurity combines technical problem solving, critical thinking, and ethical responsibility. The program provides practical skills to protect systems and data from threats.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond HCC -->
+    <section id="beyond" class="page">
+      <div class="card">
+        <h2>Academics — Beyond HCC</h2>
+        <img class="image-sm" src="assets/usf.jpg" alt="USF Campus Image">
+        <p class="lead">I am a cybersecurity major at Hillsborough Community College working toward my A.A. in Cybersecurity. My goal is to continue my education at the <strong>University of South Florida (USF)</strong> to earn a Bachelor’s degree in Cybersecurity.</p>
+
+        <h3 style="margin-top:14px">University of South Florida — B.S. in Cybersecurity</h3>
+        <p class="small">USF’s Cybersecurity program focuses on network defense, digital forensics, secure software development, and threat analysis. The curriculum prepares students for careers in security operations, penetration testing, and incident response. USF offers hands-on labs, internship opportunities, and participation in cybersecurity competitions.</p>
+
+        <div class="section">
+          <h4>Personal statement (short)</h4>
+          <p class="small">I am a cybersecurity major at Hillsborough Community College working toward my A.A. in Cybersecurity. My goal is to continue my education at the University of South Florida to earn a Bachelor’s degree in Cybersecurity. I’m motivated by a deep interest in digital security, problem-solving, and protecting systems from modern threats.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Future Career -->
+    <section id="career" class="page">
+      <div class="card">
+        <h2>Future Career</h2>
+        <p class="lead">Three positions/companies that align with a Cybersecurity degree.</p>
+
+        <div class="grid section">
+          <div class="card">
+            <h3>Security Analyst — Cisco</h3>
+            <p class="small"><strong>Title:</strong> Security Analyst<br><strong>What you do:</strong> Monitor networks for threats, analyze alerts, perform incident response, and harden systems against attacks.</p>
+            <img class="image-sm" src="assets/cisco.jpg" alt="Cisco office">
+          </div>
+
+          <div class="card">
+            <h3>Penetration Tester — CrowdStrike</h3>
+            <p class="small"><strong>Title:</strong> Penetration Tester / Ethical Hacker<br><strong>What you do:</strong> Conduct vulnerability assessments, perform controlled penetration tests, and report findings to stakeholders.</p>
+            <img class="image-sm" src="assets/crowdstrike.jpg" alt="CrowdStrike office">
+          </div>
+
+          <div class="card">
+            <h3>Incident Responder — Amazon Web Services (AWS)</h3>
+            <p class="small"><strong>Title:</strong> Incident Responder / SOC Engineer<br><strong>What you do:</strong> Triage security incidents, coordinate response efforts, and implement prevention controls at scale.</p>
+            <img class="image-sm" src="assets/aws.jpg" alt="AWS office">
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Other relevant information</h3>
+          <p class="small">Build a portfolio with labs and capture-the-flag (CTF) challenges, obtain certifications (e.g., Security+, CEH), and seek internships to gain practical experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emerging Technology -->
+    <section id="emerging" class="page">
+      <div class="card">
+        <h2>Emerging Technology — Zero Trust & Secure Access</h2>
+        <p class="lead">Selected technology: <strong>Zero Trust Architecture and Secure Access</strong></p>
+
+        <div class="two-col section">
+          <div class="col card">
+            <h3>About the technology</h3>
+            <p class="small">Zero Trust is a security model that requires verification for every user and device attempting to access resources, regardless of location. It reduces attack surfaces and improves detection of compromised credentials.</p>
+
+            <h4>How it is used</h4>
+            <ul class="list small">
+              <li>Network micro-segmentation and least-privilege access</li>
+              <li>Continuous authentication and device posture checks</li>
+              <li>Secure access to cloud resources and remote users</li>
+            </ul>
+
+            <h4>How I will use it</h4>
+            <p class="small">I will learn Zero Trust principles to design more secure systems, configure access controls in labs, and apply these concepts in internships and future security roles.</p>
+          </div>
+
+          <aside class="col card">
+            <h3>Fit with education & career</h3>
+            <p class="small">Zero Trust aligns with roles in security operations and cloud security. Coursework in networking, identity management, and cloud platforms complements practical Zero Trust implementations.</p>
+
+            <h4>Why it interests me</h4>
+            <p class="small">Zero Trust offers clear, measurable ways to improve security posture—it's practical, modern, and widely adopted by enterprises.</p>
+
+            <img class="image-sm" src="assets/zero-trust.jpg" alt="Zero Trust concept image">
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Cited -->
+    <section id="works" class="page">
+      <div class="card works-cited">
+        <h2>Works Cited</h2>
+        <p class="small">Below are the sources used to research programs, careers, and emerging technologies. Replace or expand this list with any additional sources you consult.</p>
+        <ul class="list small">
+          <li>Hillsborough Community College — Cybersecurity program pages.</li>
+          <li>University of South Florida — Cybersecurity program description.</li>
+          <li>U.S. Bureau of Labor Statistics — Cybersecurity and information security occupational profiles.</li>
+          <li>Industry reports on Zero Trust architecture and adoption.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:var(--max);margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>© Ismael Ramos — Academic Portfolio</div>
+      <div class="small">Design: High-contrast theme • Fonts: Merriweather (headings) + Inter (body)</div>
+    </div>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('[data-link]');
+    const pages = document.querySelectorAll('.page');
+
+    function activatePageById(id) {
+      const pageEl = document.getElementById(id);
+      if (!pageEl) return;
+      pages.forEach(p => p.classList.remove('active'));
+      pageEl.classList.add('active');
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+
+    links.forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      links.forEach(l => l.classList.remove('active'));
+      a.classList.add('active');
+      activatePageById(a.getAttribute('href').substring(1));
+    }));
+
+    window.addEventListener('load', () => {
+      const hash = location.hash.replace('#','');
+      if (hash) {
+        const link = document.querySelector('[href="#' + hash + '"]');
+        if (link) {
+          links.forEach(l => l.classList.remove('active'));
+          link.classList.add('active'));
+          activatePageById(hash);
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
